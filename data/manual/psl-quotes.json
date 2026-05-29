@@ -1,0 +1,93 @@
+{
+  "_comment": "Hand-cleaned editorial quotes per PSL participant, drawn from data/psl_qualitative_text_clean.csv. Priority: wrapup_rewarding > wrapup_impact > program_comments > why_peer_supporter > environment_comments. Light editing for grammar, punctuation, filler, and length only — meaning is preserved verbatim. First-person voice is preserved throughout. Third-person interview-note framings (e.g. 'X reported…', 'She felt…') are intentionally NOT used.",
+  "participants": {
+    "PSL-001": {
+      "source": "wrapup_rewarding",
+      "quote": "I have a natural inclination to be a supporter — but this program has allowed me to take one hat off and put another on. I really feel like I have a role as a peer supporter, and it has strengthened what I do with my colleagues."
+    },
+    "PSL-004": {
+      "source": "program_comments",
+      "quote": "It's the first time I have felt that Rutgers does care about our well-being."
+    },
+    "PSL-005": {
+      "source": "why_peer_supporter",
+      "quote": "To pay it forward — to offer the same empathy and safe space that I have been afforded, and to keep growing my skills as a supporter."
+    },
+    "PSL-006": {
+      "source": "wrapup_rewarding",
+      "quote": "It's rewarding to know that what I'm doing is having an impact. When I circle back with people, I can see things improving for them. Some have even come back to thank me."
+    },
+    "PSL-008": {
+      "source": "program_comments",
+      "quote": "I feel honored to have learned from Peggy and Amy, and to practice these skills with people from across the New Brunswick campus."
+    },
+    "PSL-007": {
+      "source": "why_peer_supporter",
+      "quote": "To learn, grow, and support others."
+    },
+    "PSL-009": {
+      "source": "wrapup_rewarding",
+      "quote": "Practicing the listening skills has been very rewarding. Being connected to so many others has been great — Rutgers is such a huge place, and the connective tissue to keep people connected is sometimes missing."
+    },
+    "PSL-010": {
+      "source": "program_comments",
+      "quote": "I've really appreciated being able to talk openly and connect with folks across Rutgers. It is nice to be privileged with their vulnerabilities, and to entrust them with mine."
+    },
+    "PSL-012": {
+      "source": "program_comments",
+      "quote": "My experience in the peer support program helped me connect with others in this large university and feel like I was part of a community."
+    },
+    "PSL-013": {
+      "source": "why_peer_supporter",
+      "quote": "I value opportunities that create space for colleagues to connect on a deeper level. I want to enhance my skills to better support my colleagues — and to expand my village."
+    },
+    "PSL-015": {
+      "source": "why_peer_supporter",
+      "quote": "I would love to feel more connected to the people I work with — to meet people across the university while improving my ability to listen deeply and support others."
+    },
+    "PSL-016": {
+      "source": "wrapup_rewarding",
+      "quote": "I didn't realize how therapeutic speaking with everyone would be. I get to practice and share with my peers — people who understood the work, or even being a mom. You feel good when you walk away from a person and they feel lighter."
+    },
+    "PSL-018": {
+      "source": "why_peer_supporter",
+      "quote": "I want to provide a safe space for colleagues to talk about the stresses and concerns of their work — and to help guide them to resources that might help."
+    },
+    "PSL-019": {
+      "source": "program_comments",
+      "quote": "I felt safe showing vulnerability within the cohort. It was great to practice skills together and give each other grace as we learned."
+    },
+    "PSL-023": {
+      "source": "program_comments",
+      "quote": "I used to be an academic peer supporter during university — this reminded me of that in many ways, but more social and personal than goal-focused. I really enjoyed it."
+    },
+    "PSL-024": {
+      "source": "program_comments",
+      "quote": "I'm grateful for the opportunity to learn and model skills aligned with my passions for a holistic approach to health and well-being."
+    },
+    "PSL-027": {
+      "source": "wrapup_rewarding",
+      "quote": "The other people in this meant a lot to me — to see people experiencing similar things. Understanding when to step back and listen has been really impactful."
+    },
+    "PSL-029": {
+      "source": "program_comments",
+      "quote": "I found it great to practice with others and meet new people. I actually needed the opportunity to share some personal issues I was having — and felt very supported doing so."
+    },
+    "PSL-030": {
+      "source": "program_comments",
+      "quote": "I always felt I was a good source of support for those around me — but through this program I learned ways to be better. I'm more aware now of small things I can do differently to lead to more thoughtful, meaningful conversations."
+    },
+    "PSL-031": {
+      "source": "wrapup_rewarding",
+      "quote": "I've become more aware of the stress my fellow staff are experiencing, and I'm able to help by saying hello, smiling, reaching out, having a conversation. It's making a difference."
+    },
+    "PSL-032": {
+      "source": "program_comments",
+      "quote": "I enjoyed getting to know staff from other departments. Peggy and Amy provided a welcoming, safe environment — and gave me a new set of tools for my work and home life."
+    },
+    "PSL-033": {
+      "source": "wrapup_impact",
+      "quote": "A colleague was talking to me about issues with her program. We talked for 45 minutes — I listened and supported her, and we worked on a plan together. She is using it. The brainstorming was really powerful."
+    }
+  }
+}

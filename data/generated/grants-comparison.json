@@ -1,0 +1,451 @@
+{
+  "prior": {
+    "cycle": "2024-2025",
+    "grants": 25,
+    "activities": 124,
+    "participants": 1400,
+    "totalBudget": 26354,
+    "schoolsUnits": 11,
+    "wow": {
+      "cycle": "2024-2025",
+      "grant_family": "Wellness at Work",
+      "grant_family_id": "WOW",
+      "number_of_grants": 8,
+      "number_of_faculty_staff_recipients": 18,
+      "number_of_student_recipients": null,
+      "schools_units_represented": 9,
+      "number_of_activities": 49,
+      "reported_total_participants": 173,
+      "reported_total_participants_type": "duplicated attendance represented in the current cleaned implementation dataset",
+      "total_budget": 7812,
+      "data_notes": [
+        "Pass 5 locks the stakeholder-facing implementation totals to 49 activities and 173 duplicated attendance for 2024-2025 Wellness at Work.",
+        "The Care Cart did not capture a project-level participant count.",
+        "Tranquility Together reports 14-16 unduplicated participants each session.",
+        "Total budget reflects proposal/request amounts added from the 2024-2025 Wellness at Work working/application file, not confirmed final spend."
+      ],
+      "common_patterns": [
+        "Faculty and staff wanted low-pressure ways to connect outside normal work teams.",
+        "Scheduling, visibility, and formal permission to attend were recurring barriers.",
+        "Nature, movement, peer support, and flexible formats appeared repeatedly as effective program patterns.",
+        "Several projects emphasized that wellness programming needs to be visible, repeated, and easy to access."
+      ],
+      "recommended_product_signals": [
+        "Track attendance separately from duplicated session participation.",
+        "Capture whether participants met someone new or connected across units.",
+        "Track barriers such as scheduling, location, workload, and awareness.",
+        "Add planning reminders for early location booking, marketing, leadership support, and volunteer/team building."
+      ],
+      "number_of_project_records": 8,
+      "representation_summary": {
+        "faculty_staff_leads": {
+          "count": 18,
+          "list": [
+            "Aakanksha Deoli",
+            "Alyssa Juntilla",
+            "Anita Franzione",
+            "David Shernoff",
+            "Deana Pagnozzi",
+            "Frederick Curry",
+            "Gary Altman",
+            "Jamey Lister",
+            "Joseph Ventola",
+            "Kathleen Howell",
+            "Lori Chimento",
+            "Mary Nucci",
+            "Megan Gerrity",
+            "Micheal Saxe",
+            "Rachel Lyons",
+            "Safiena Salaman",
+            "Sarah Baig",
+            "Stephanie Kose-Crozier"
+          ]
+        },
+        "faculty_leads_inferred": {
+          "count": 0,
+          "list": []
+        },
+        "staff_leads_inferred": {
+          "count": 0,
+          "list": []
+        },
+        "schools_departments_units_represented": {
+          "count": 9,
+          "list": [
+            "Edward J. Bloustein School of Planning and Public Policy",
+            "Institute for Families",
+            "Mason Gross School of the Arts",
+            "Rutgers Center for Mathematics, Science, and Computer Education",
+            "Rutgers Cooperative Extension",
+            "Rutgers Division of Continuing Studies",
+            "School of Environmental and Biological Sciences, Department of Human Ecology",
+            "School of Environmental and Biological Sciences, Department of Plant Biology",
+            "School of Social Work"
+          ]
+        },
+        "display_note": "Lists deduplicate standardized names/units. Faculty/staff split is only populated where role labels were explicit."
+      }
+    },
+    "cg": {
+      "cycle": "2024-2025",
+      "grant_family": "Connection Grant",
+      "grant_family_id": "CG",
+      "number_of_grants": 17,
+      "number_of_project_records": 16,
+      "number_of_student_recipients": 18,
+      "number_of_faculty_staff_sponsors": 15,
+      "schools_units_represented": 11,
+      "number_of_activities": 75,
+      "reported_total_participants": 1227,
+      "reported_total_participants_type": "sum of project-level reported participants in cleaned records; source report also states 1000+ duplicated participants",
+      "total_budget": 18542,
+      "data_notes": [
+        "The source booklet states 17 grants, 18 student recipients, 15 faculty/staff sponsors, 11 schools/units, 75 activities, and 1000+ duplicated participants.",
+        "This cleaned implementation file contains 16 project-level records available for visualization.",
+        "The project-level reported participant sum is 1,227.",
+        "Wellness Through Clay budget is intentionally stored as $1,500 per user instruction.",
+        "Introduction to Zen budget was removed per user-reviewed correction; 2024-2025 Connection Grant total budget reflects available project-level budgets excluding that project."
+      ],
+      "common_patterns": [
+        "Accessible, low-pressure formats helped students participate without needing prior experience.",
+        "Creative, movement-based, food/nutrition, and nature-based programs repeatedly supported social connection.",
+        "Central location, personal outreach, and early marketing were recurring participation drivers.",
+        "Repeated sessions helped build continuity, while one-time open events supported broader reach."
+      ],
+      "recommended_product_signals": [
+        "Separate high-reach programs from high-touch programs when reviewing results.",
+        "Track unique and duplicated attendance separately in future cycles.",
+        "Capture campus/location explicitly for all programs.",
+        "Track participant connection outcomes consistently so comparison graphs are reliable."
+      ],
+      "representation_summary": {
+        "student_leads": {
+          "count": 32,
+          "list": [
+            "Adia Fielder",
+            "Alexander Gamble",
+            "Alyssa Santiago",
+            "Analea Nyktas",
+            "Arishita Gupta",
+            "Aruna Krishnan",
+            "Ava Mortillaro",
+            "Carys Neill / Rutgers Healthy Dining Team",
+            "Charley Wang",
+            "Frank Okeke",
+            "Gary Altman",
+            "Hyun Sunwoo",
+            "Ishan Gupta",
+            "Jacqueline Finley",
+            "Jade Tollis",
+            "Juliette Loftus",
+            "Leah Kapps",
+            "Mac Torpey",
+            "Madison Miller",
+            "Naomi Zafir",
+            "Nrupali Patel",
+            "Priya Gohil",
+            "Rebecca Risman",
+            "Sahithya Suryanarayanan",
+            "Shelby Schwartz",
+            "Sky West",
+            "Trina Baptista",
+            "Truc Le",
+            "Tsu-Yi Chien",
+            "Victoria Valentin",
+            "Vivian Glenn",
+            "Zina Ogunnaya"
+          ]
+        },
+        "student_units_represented": {
+          "count": 9,
+          "list": [
+            "Counseling, Alcohol, and Other Drug Assistance Program and Psychiatric Services (CAPS)",
+            "Graduate School of Applied and Professional Psychology",
+            "Harvest at Institute for Food, Nutrition and Health",
+            "Mason Gross School of the Arts",
+            "Rutgers Business School",
+            "School of Arts and Sciences",
+            "School of Communication and Information",
+            "School of Engineering",
+            "School of Environmental and Biological Sciences"
+          ]
+        },
+        "faculty_staff_sponsors": {
+          "count": 15,
+          "list": [
+            "Alexandra Ceribelli",
+            "Donald Schaffner",
+            "Gary Altman",
+            "Hee Chung Chun",
+            "Jeff Friedman",
+            "Jennifer Jones-Damis",
+            "Kristen Labazzo",
+            "Nrupali Patel",
+            "Peggy Policastro",
+            "Peter Economou",
+            "Richard Dool",
+            "Richard Lathrop",
+            "Sharon Glazer",
+            "Sheila Tabanli",
+            "Stacy Trukowski"
+          ]
+        },
+        "sponsor_units_represented": {
+          "count": 0,
+          "list": []
+        },
+        "faculty_sponsors_inferred": {
+          "count": 15,
+          "list": [
+            "Alexandra Ceribelli",
+            "Donald Schaffner",
+            "Gary Altman",
+            "Hee Chung Chun",
+            "Jeff Friedman",
+            "Jennifer Jones-Damis",
+            "Kristen Labazzo",
+            "Nrupali Patel",
+            "Peggy Policastro",
+            "Peter Economou",
+            "Richard Dool",
+            "Richard Lathrop",
+            "Sharon Glazer",
+            "Sheila Tabanli",
+            "Stacy Trukowski"
+          ]
+        },
+        "staff_sponsors_inferred": {
+          "count": 0,
+          "list": []
+        },
+        "display_note": "Counts are deduplicated by standardized name/unit where available. Role splits are inferred only when the source text clearly identifies faculty or staff."
+      }
+    }
+  },
+  "current": {
+    "cycle": "2025-2026",
+    "grants": 17,
+    "activities": 86,
+    "participants": 1603,
+    "totalBudget": 14784,
+    "schoolsUnits": 13,
+    "wow": {
+      "cycle": "2025-2026",
+      "grant_family": "Wellness at Work",
+      "grant_family_id": "WOW",
+      "number_of_grants": 9,
+      "number_of_project_records": 9,
+      "schools_units_represented": 13,
+      "number_of_activities": 45,
+      "reported_total_participants": 786,
+      "reported_total_participants_type": "duplicated session attendance summed from cleaned final report/session attendance counts; not confirmed unique reach",
+      "total_budget": 8566,
+      "data_notes": [
+        "This is a final-report-derived update only; preserve existing budget totals unless separately updated from finance tracking.",
+        "Unique reach remains null unless the response explicitly states a non-duplicated total across all sessions.",
+        "Nourish to Flourish was matched to the existing 2025-2026 WOW project row despite the Qualtrics grant-type answer saying Connection Grant, because the provided project rows classify it as WOW.",
+        "May 15 final reports added outcomes for the 2025-2026 Wellness at Work projects that were previously budget-only.",
+        "Embodied Wellness through Polestar Pilates uses user-provided IFNH Pilates Mat Spring 2026 attendance because a completed May 15 final survey row was not found.",
+        "Look at You GROW and Wellness Sensory Garden use duplicated attendance because duplicated session values were provided."
+      ],
+      "common_patterns": [],
+      "recommended_product_signals": [],
+      "representation_summary": {
+        "faculty_staff_leads": {
+          "count": 42,
+          "list": [
+            "Aakanksha Deoli",
+            "Alyssa Preziosi",
+            "Amanda Hess",
+            "Amy Meerovich",
+            "Andrea DiSanto",
+            "Anita Franzione",
+            "Annette Smutko",
+            "Ashley Higgins",
+            "Ashley Rosal",
+            "Barbara Sinacori",
+            "Cassandra Oliveras-Moreno",
+            "Daniel Jacobs",
+            "Erica Correa",
+            "Frederick Curry",
+            "Harna Patel",
+            "Jay Stefanelli",
+            "Jennifer Korneski",
+            "Jessica Shick",
+            "Jill Brochinsky",
+            "Jillian Lynch",
+            "Joanna Como",
+            "Julie Polyak",
+            "Kate Brown",
+            "Kathy Dowden",
+            "Kristine Rappaport",
+            "Laura Zottarelli",
+            "Lauren Carino",
+            "Liam Frank",
+            "Lisa Rothenburger",
+            "Megan Kreuziger",
+            "Megan Lotts",
+            "Melissa Bright",
+            "Michael Saxe",
+            "Mikaela Kane",
+            "Mya Nester-Watt",
+            "Patty Oehmke",
+            "Robert Kurland",
+            "Shailja Mathur",
+            "Stephanie Kose-Crozier",
+            "Steven Malin",
+            "Traci Cummings-McGreal",
+            "Vanessa Ortiz"
+          ]
+        },
+        "faculty_leads_inferred": {
+          "count": 0,
+          "list": []
+        },
+        "staff_leads_inferred": {
+          "count": 0,
+          "list": []
+        },
+        "schools_departments_units_represented": {
+          "count": 13,
+          "list": [
+            "Division of Student Affairs, Student Orientation and Transition Programs / Graduate Student Life",
+            "Edward J. Bloustein School of Planning and Public Policy",
+            "Mason Gross School of the Arts",
+            "Mason Gross School of the Arts, Department of Art & Design",
+            "One Stop Student Services Center, Division of Enrollment Management",
+            "Rutgers Business School",
+            "Rutgers Cooperative Extension of Somerset County",
+            "Rutgers University Libraries",
+            "School of Arts and Sciences",
+            "School of Arts and Sciences, Department of Kinesiology and Health",
+            "School of Communication and Information",
+            "School of Environmental and Biological Sciences",
+            "School of Nursing"
+          ]
+        },
+        "display_note": "Lists deduplicate standardized names/units. Faculty/staff split is only populated where role labels were explicit."
+      }
+    },
+    "cg": {
+      "cycle": "2025-2026",
+      "grant_family": "Connection Grant",
+      "grant_family_id": "CG",
+      "number_of_grants": 8,
+      "number_of_project_records": 8,
+      "schools_units_represented": 11,
+      "number_of_activities": 41,
+      "reported_total_participants": 817,
+      "reported_total_participants_type": "duplicated session attendance summed from cleaned final report/session attendance counts; not confirmed unique reach",
+      "total_budget": 6218,
+      "data_notes": [
+        "This is a final-report-derived update only; preserve existing budget totals unless separately updated from finance tracking.",
+        "Unique reach remains null unless the response explicitly states a non-duplicated total across all sessions.",
+        "Planting a Healthy Mindset was confirmed by the user as a 2025-2026 Connection Grant and is included in this cycle count.",
+        "Pass 5 locks the stakeholder-facing duplicated attendance total to 817 across 41 reported activities, including the finalized WTC total of 114.",
+        "Wellness Through Clay preserves the reviewed official duplicated attendance total of 114 across 8 sessions, rather than the partial May 15 row totaling 68."
+      ],
+      "common_patterns": [
+        "Course integration supported attendance.",
+        "Location alignment mattered for faculty/staff participation.",
+        "Low-pressure activities helped nursing students connect outside academics."
+      ],
+      "recommended_product_signals": [
+        "Track unique participants separately from session attendance.",
+        "Track participant role groups separately when programs aim to include students, faculty, and staff.",
+        "Use campus-aligned scheduling when faculty/staff participation is a goal."
+      ],
+      "representation_summary": {
+        "student_leads": {
+          "count": 22,
+          "list": [
+            "Aimee Jose",
+            "Alexandria Ambrose",
+            "Alyssa Perez",
+            "Anastasia Ikhelson",
+            "Andre Ascura",
+            "Bhavya Reddy",
+            "Elise Nitzsche",
+            "Gene Angeles",
+            "Ian Joy",
+            "Ikjot Paur",
+            "Karina Hapun",
+            "Leudgiana Marcelin",
+            "Priya Gohil",
+            "Ragavi Shantharam",
+            "Saule Mikaliunaite",
+            "Shae Zimmermann",
+            "Sophia Piper",
+            "Vaidik Patel",
+            "Victoria Valentin",
+            "Vivian Glenn",
+            "Zabrina Garofalo",
+            "Zofia Garofalo"
+          ]
+        },
+        "student_units_represented": {
+          "count": 11,
+          "list": [
+            "Department of Ecology, Evolution and Natural Resources",
+            "Department of Marine and Coastal Sciences",
+            "Graduate School of Applied and Professional Psychology",
+            "Rutgers Catholic Center",
+            "Rutgers Recreation",
+            "School of Arts and Sciences",
+            "School of Engineering",
+            "School of Environmental and Biological Sciences",
+            "School of Graduate Studies",
+            "School of Management and Labor Relations",
+            "School of Nursing"
+          ]
+        },
+        "faculty_staff_sponsors": {
+          "count": 9,
+          "list": [
+            "Anna Palka",
+            "Daphne Munroe",
+            "Gary Altman",
+            "Joanne Hunt",
+            "Nrupali Patel",
+            "Sheila Tabanli",
+            "Stacy Trukowski",
+            "Sydnee Weinberg",
+            "Traci Cummings-McGreal"
+          ]
+        },
+        "sponsor_units_represented": {
+          "count": 7,
+          "list": [
+            "Rutgers Catholic Center",
+            "Rutgers Recreation",
+            "School of Arts and Sciences, Department of Kinesiology and Health",
+            "School of Arts and Sciences, Department of Mathematics",
+            "School of Environmental and Biological Sciences, Department of Marine and Coastal Sciences",
+            "School of Environmental and Biological Sciences, Department of Plant Biology",
+            "School of Nursing"
+          ]
+        },
+        "faculty_sponsors_inferred": {
+          "count": 9,
+          "list": [
+            "Anna Palka",
+            "Daphne Munroe",
+            "Gary Altman",
+            "Joanne Hunt",
+            "Nrupali Patel",
+            "Sheila Tabanli",
+            "Stacy Trukowski",
+            "Sydnee Weinberg",
+            "Traci Cummings-McGreal"
+          ]
+        },
+        "staff_sponsors_inferred": {
+          "count": 0,
+          "list": []
+        },
+        "display_note": "Counts are deduplicated by standardized name/unit where available. Role splits are inferred only when the source text clearly identifies faculty or staff."
+      }
+    }
+  },
+  "generatedAt": "2026-05-28T17:30:51.594Z"
+}

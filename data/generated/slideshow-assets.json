@@ -1,0 +1,422 @@
+{
+  "generatedAt": "2026-05-28T17:31:06.070Z",
+  "psl": [
+    {
+      "src": "/generated/slideshow/peer-support-leaders-photo-scarletwell-peer-support-program-jan-2026-100.jpg",
+      "kind": "photo",
+      "teamId": "psl",
+      "teamLabel": "Peer Support Leaders"
+    },
+    {
+      "src": "/generated/slideshow/peer-support-leaders-photo-scarletwell-peer-support-program-jan-2026-107.jpg",
+      "kind": "photo",
+      "teamId": "psl",
+      "teamLabel": "Peer Support Leaders"
+    },
+    {
+      "src": "/generated/slideshow/peer-support-leaders-photo-scarletwell-peer-support-program-jan-2026-111.jpg",
+      "kind": "photo",
+      "teamId": "psl",
+      "teamLabel": "Peer Support Leaders"
+    },
+    {
+      "src": "/generated/slideshow/peer-support-leaders-photo-scarletwell-peer-support-program-jan-2026-112.jpg",
+      "kind": "photo",
+      "teamId": "psl",
+      "teamLabel": "Peer Support Leaders"
+    },
+    {
+      "src": "/generated/slideshow/peer-support-leaders-photo-psl-2025-2026-1.jpg",
+      "kind": "photo",
+      "teamId": "psl",
+      "teamLabel": "Peer Support Leaders"
+    },
+    {
+      "src": "/generated/slideshow/peer-support-leaders-photo-peer-support-leader-1.jpg",
+      "kind": "photo",
+      "teamId": "psl",
+      "teamLabel": "Peer Support Leaders"
+    }
+  ],
+  "grants": {
+    "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts": [
+      {
+        "src": "/generated/slideshow/advancing-renewal-photo-advancing-renewal-2.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+        "teamLabel": "Advancing Renewal"
+      },
+      {
+        "src": "/generated/slideshow/advancing-renewal-photo-advancing-renewal-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+        "teamLabel": "Advancing Renewal"
+      },
+      {
+        "src": "/generated/slideshow/advancing-renewal-photo-advancing-renewal-4.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+        "teamLabel": "Advancing Renewal"
+      },
+      {
+        "src": "/generated/slideshow/advancing-renewal-photo-advancing-renewal.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+        "teamLabel": "Advancing Renewal"
+      },
+      {
+        "src": "/generated/slideshow/advancing-renewal-photo-ran-clay-massage.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+        "teamLabel": "Advancing Renewal"
+      },
+      {
+        "src": "/generated/slideshow/advancing-renewal-photo-advancing-renewal-5.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+        "teamLabel": "Advancing Renewal"
+      }
+    ],
+    "2025-2026-CG-ru-beautiful-a-beloved-night-for-women": [
+      {
+        "src": "/generated/slideshow/beloved-a-night-for-women-flyer-ru-beloved-be-the-light-charm-night.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-CG-ru-beautiful-a-beloved-night-for-women",
+        "teamLabel": "Beloved: A Night for Women"
+      },
+      {
+        "src": "/generated/slideshow/beloved-a-night-for-women-photo-beloved-1.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-ru-beautiful-a-beloved-night-for-women",
+        "teamLabel": "Beloved: A Night for Women"
+      },
+      {
+        "src": "/generated/slideshow/beloved-a-night-for-women-photo-beloved-2.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-ru-beautiful-a-beloved-night-for-women",
+        "teamLabel": "Beloved: A Night for Women"
+      },
+      {
+        "src": "/generated/slideshow/beloved-a-night-for-women-photo-beloved-3.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-ru-beautiful-a-beloved-night-for-women",
+        "teamLabel": "Beloved: A Night for Women"
+      },
+      {
+        "src": "/generated/slideshow/beloved-a-night-for-women-photo-beloved-4.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-ru-beautiful-a-beloved-night-for-women",
+        "teamLabel": "Beloved: A Night for Women"
+      }
+    ],
+    "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement": [
+      {
+        "src": "/generated/slideshow/calisthenics-for-community-flyer-puppy-yoga.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement",
+        "teamLabel": "Calisthenics for Community"
+      },
+      {
+        "src": "/generated/slideshow/calisthenics-for-community-photo-cales-1.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement",
+        "teamLabel": "Calisthenics for Community"
+      },
+      {
+        "src": "/generated/slideshow/calisthenics-for-community-photo-cales-2.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement",
+        "teamLabel": "Calisthenics for Community"
+      },
+      {
+        "src": "/generated/slideshow/calisthenics-for-community-photo-cales-3.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement",
+        "teamLabel": "Calisthenics for Community"
+      }
+    ],
+    "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden": [
+      {
+        "src": "/generated/slideshow/clams-crops-and-calm-flyer-garden-planning-wellness-flyer.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden",
+        "teamLabel": "Clams, Crops, and Calm"
+      },
+      {
+        "src": "/generated/slideshow/clams-crops-and-calm-photo-clams-crops-calm-2.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden",
+        "teamLabel": "Clams, Crops, and Calm"
+      },
+      {
+        "src": "/generated/slideshow/clams-crops-and-calm-photo-clams-crops-calm-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden",
+        "teamLabel": "Clams, Crops, and Calm"
+      },
+      {
+        "src": "/generated/slideshow/clams-crops-and-calm-photo-clams-crops-calm.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden",
+        "teamLabel": "Clams, Crops, and Calm"
+      }
+    ],
+    "2025-2026-WOW-embodied-wellness-through-polestar-pilates": [
+      {
+        "src": "/generated/slideshow/embodied-wellness-through-polestar-pilates-photo-pilates-embodied.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-embodied-wellness-through-polestar-pilates",
+        "teamLabel": "Embodied Wellness through Polestar Pilates"
+      }
+    ],
+    "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection": [
+      {
+        "src": "/generated/slideshow/limitless-wellness-at-rutgers-flyer-v-2-master-wellness-week-april-2026.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection",
+        "teamLabel": "Limitless Wellness at Rutgers"
+      },
+      {
+        "src": "/generated/slideshow/limitless-wellness-at-rutgers-photo-limitless-wellness-2.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection",
+        "teamLabel": "Limitless Wellness at Rutgers"
+      },
+      {
+        "src": "/generated/slideshow/limitless-wellness-at-rutgers-photo-limitless-wellness-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection",
+        "teamLabel": "Limitless Wellness at Rutgers"
+      },
+      {
+        "src": "/generated/slideshow/limitless-wellness-at-rutgers-photo-limitless-wellness-4.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection",
+        "teamLabel": "Limitless Wellness at Rutgers"
+      }
+    ],
+    "2025-2026-WOW-look-at-you-grow-wellness-blooms-where-you-water-it": [
+      {
+        "src": "/generated/slideshow/look-at-you-grow-photo-grow-1.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-look-at-you-grow-wellness-blooms-where-you-water-it",
+        "teamLabel": "Look at You GROW"
+      },
+      {
+        "src": "/generated/slideshow/look-at-you-grow-photo-grow-2.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-look-at-you-grow-wellness-blooms-where-you-water-it",
+        "teamLabel": "Look at You GROW"
+      },
+      {
+        "src": "/generated/slideshow/look-at-you-grow-photo-grow-3.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-look-at-you-grow-wellness-blooms-where-you-water-it",
+        "teamLabel": "Look at You GROW"
+      }
+    ],
+    "2025-2026-CG-planting-a-healthy-mindset": [
+      {
+        "src": "/generated/slideshow/planting-a-healthy-mindset-photo-planting-1.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-planting-a-healthy-mindset",
+        "teamLabel": "Planting a Healthy Mindset"
+      },
+      {
+        "src": "/generated/slideshow/planting-a-healthy-mindset-photo-planting-2.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-planting-a-healthy-mindset",
+        "teamLabel": "Planting a Healthy Mindset"
+      },
+      {
+        "src": "/generated/slideshow/planting-a-healthy-mindset-photo-planting-3.png",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-planting-a-healthy-mindset",
+        "teamLabel": "Planting a Healthy Mindset"
+      }
+    ],
+    "2025-2026-WOW-meet-your-stretch-goals-creating-physical-and-mental-flexibility": [
+      {
+        "src": "/generated/slideshow/meet-your-stretch-goals-flyer-meet-your-stretch-goals-2.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-WOW-meet-your-stretch-goals-creating-physical-and-mental-flexibility",
+        "teamLabel": "Meet Your Stretch Goals"
+      }
+    ],
+    "2025-2026-CG-move-with-meaning-a-wellness-experience-focused-on-mindful-movement-presence-and-emotional": [
+      {
+        "src": "/generated/slideshow/move-with-meaning-flyer-move-with-meaning.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-CG-move-with-meaning-a-wellness-experience-focused-on-mindful-movement-presence-and-emotional",
+        "teamLabel": "Move with Meaning"
+      },
+      {
+        "src": "/generated/slideshow/move-with-meaning-photo-move-with-meaning-2.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-move-with-meaning-a-wellness-experience-focused-on-mindful-movement-presence-and-emotional",
+        "teamLabel": "Move with Meaning"
+      },
+      {
+        "src": "/generated/slideshow/move-with-meaning-photo-move-with-meaning-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-move-with-meaning-a-wellness-experience-focused-on-mindful-movement-presence-and-emotional",
+        "teamLabel": "Move with Meaning"
+      }
+    ],
+    "2025-2026-WOW-nourish-to-flourish": [
+      {
+        "src": "/generated/slideshow/nourish-to-flourish-flyer-nurses-retreat-oct-2025.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-WOW-nourish-to-flourish",
+        "teamLabel": "Nourish to Flourish"
+      },
+      {
+        "src": "/generated/slideshow/nourish-to-flourish-photo-nourish-1.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-nourish-to-flourish",
+        "teamLabel": "Nourish to Flourish"
+      }
+    ],
+    "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets": [
+      {
+        "src": "/generated/slideshow/paw-sitive-connections-photo-pawsitive-new-1.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets",
+        "teamLabel": "Paw-sitive Connections"
+      },
+      {
+        "src": "/generated/slideshow/paw-sitive-connections-photo-pawsitive-new-2.png",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets",
+        "teamLabel": "Paw-sitive Connections"
+      },
+      {
+        "src": "/generated/slideshow/paw-sitive-connections-photo-pawsitive-1.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets",
+        "teamLabel": "Paw-sitive Connections"
+      },
+      {
+        "src": "/generated/slideshow/paw-sitive-connections-photo-pawsitive-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets",
+        "teamLabel": "Paw-sitive Connections"
+      }
+    ],
+    "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp": [
+      {
+        "src": "/generated/slideshow/resinate-flyer-resinate-spring-26-flyer-11.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp",
+        "teamLabel": "Resinate"
+      },
+      {
+        "src": "/generated/slideshow/resinate-photo-resinate-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp",
+        "teamLabel": "Resinate"
+      },
+      {
+        "src": "/generated/slideshow/resinate-photo-resinate-4.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp",
+        "teamLabel": "Resinate"
+      },
+      {
+        "src": "/generated/slideshow/resinate-photo-resinate.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp",
+        "teamLabel": "Resinate"
+      }
+    ],
+    "2025-2026-CG-trail-doodles-incorporating": [
+      {
+        "src": "/generated/slideshow/trail-doodles-flyer-october-hike-flyer.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-CG-trail-doodles-incorporating",
+        "teamLabel": "Trail Doodles"
+      },
+      {
+        "src": "/generated/slideshow/trail-doodles-photo-trail-doodles-2.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-trail-doodles-incorporating",
+        "teamLabel": "Trail Doodles"
+      },
+      {
+        "src": "/generated/slideshow/trail-doodles-photo-trail-doodles.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-trail-doodles-incorporating",
+        "teamLabel": "Trail Doodles"
+      },
+      {
+        "src": "/generated/slideshow/trail-doodles-photo-trail-doodles-5.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-trail-doodles-incorporating",
+        "teamLabel": "Trail Doodles"
+      }
+    ],
+    "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony": [
+      {
+        "src": "/generated/slideshow/wellness-sensory-garden-flyer-wellness-week-wellness-sensory-garden-4-1.png",
+        "kind": "flyer",
+        "teamId": "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony",
+        "teamLabel": "Wellness Sensory Garden"
+      },
+      {
+        "src": "/generated/slideshow/wellness-sensory-garden-photo-wellness-sensory-garden-1.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony",
+        "teamLabel": "Wellness Sensory Garden"
+      },
+      {
+        "src": "/generated/slideshow/wellness-sensory-garden-photo-wellness-sensory-garden-2.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony",
+        "teamLabel": "Wellness Sensory Garden"
+      },
+      {
+        "src": "/generated/slideshow/wellness-sensory-garden-photo-wellness-sensory-garden-3.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony",
+        "teamLabel": "Wellness Sensory Garden"
+      }
+    ],
+    "2025-2026-CG-wellness-through-clay": [
+      {
+        "src": "/generated/slideshow/wellness-through-clay-photo-wellnessthroughclay-team.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-wellness-through-clay",
+        "teamLabel": "Wellness Through Clay"
+      },
+      {
+        "src": "/generated/slideshow/wellness-through-clay-photo-wellnessthroughclay-creations.jpg",
+        "kind": "photo",
+        "teamId": "2025-2026-CG-wellness-through-clay",
+        "teamLabel": "Wellness Through Clay"
+      }
+    ]
+  },
+  "announcement": null,
+  "unmatched": [
+    "assets/photos/2025-2026 Grant Flyers and Images/3B5DC457-7B43-4B7A-BA65-AF7C1B2FD972_4_5005_c.jpeg",
+    "assets/photos/2025-2026 Grant Flyers and Images/7F7B7B6F-FF27-429B-963E-E6F59DC6FD08.jpeg",
+    "assets/photos/2025-2026 Grant Flyers and Images/937EB7BE-08D7-40C5-BAC6-B862131CC4B8_1_102_o.jpeg",
+    "assets/photos/2025-2026 Grant Flyers and Images/Event Images.pdf",
+    "assets/photos/2025-2026 Grant Flyers and Images/F0A7F300-1AAA-465C-B0B3-56ED91901917_1_105_c.jpeg",
+    "assets/photos/2025-2026 Grant Flyers and Images/Flyer for Hike 3.png",
+    "assets/photos/2025-2026 Grant Flyers and Images/Flyer_October 23rd Class.png",
+    "assets/photos/2025-2026 Grant Flyers and Images/IMG_6492.jpeg",
+    "assets/photos/2025-2026 Grant Flyers and Images/IMG_6748.JPEG",
+    "assets/photos/2025-2026 Grant Flyers and Images/IMG_6770.JPEG",
+    "assets/photos/2025-2026 Grant Flyers and Images/IMG_7127.jpg",
+    "assets/photos/2025-2026 Grant Flyers and Images/IMG_7135.jpg",
+    "assets/photos/2025-2026 Grant Flyers and Images/RL_P1944_Mental-Health-and-Wellness-Week_General_8.5x11_S26.pdf",
+    "assets/photos/2025-2026 Grant Flyers and Images/ScarletWell Book Swap 1.HEIC",
+    "assets/photos/2025-2026 Grant Flyers and Images/ScarletWell Book Swap.HEIC",
+    "assets/photos/2025-2026 Grant Flyers and Images/ScarletWell Pause 1.heic",
+    "assets/photos/2025-2026 Grant Flyers and Images/ScarletWell Pause 2.heic",
+    "assets/photos/2025-2026 Grant Flyers and Images/ScarletWell Pause.heic",
+    "assets/photos/2025-2026 Grant Flyers and Images/V2 Book Swap Flyer (1) (2) (1).png",
+    "assets/photos/2025-2026 Grant Flyers and Images/Wellness Champions.heic"
+  ]
+}

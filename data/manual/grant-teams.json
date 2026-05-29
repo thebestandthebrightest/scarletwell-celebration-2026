@@ -1,0 +1,251 @@
+{
+  "_comment": "Canonical team rosters and curated quote excerpts per 2025–2026 grant. Names sourced from final-report team_raw / faculty_staff_leads / sponsor fields in scarletwell-cycle-data-v4-cleaned.json. Quote excerpts pulled from other_comments / accomplishments / feedback_summary. Edit here to correct or add detail. NOTE: grant team IDs match source IDs verbatim — source data contains 'though' / 'through' typos and some truncated slugs.",
+  "teams": {
+    "2025-2026-WOW-nourish-to-flourish": {
+      "primaryLead": "Traci Cummings-McGreal",
+      "leads": [
+        "Barbara Sinacori",
+        "Traci Cummings-McGreal",
+        "Quawntashea Bailey"
+      ],
+      "leadAffiliation": "School of Nursing",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants valued the opportunity to connect through nutrition, wellness, and shared experiences around food.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts": {
+      "primaryLead": "Megan Lotts",
+      "leads": [
+        "Megan Lotts",
+        "Cassandra Oliveras-Moreno"
+      ],
+      "leadAffiliation": "Rutgers Libraries & Mason Gross School of the Arts",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants reflected on the importance of creativity, healing, and renewal through artistic expression.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-embodied-wellness-through-polestar-pilates": {
+      "primaryLead": "Frederick Curry",
+      "leads": [
+        "Frederick Curry",
+        "Michael Saxe",
+        "Patty Oehmke"
+      ],
+      "leadAffiliation": "Institute for Food, Nutrition, and Health",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants got to learn about each other's work and personal lives through informal conversations across the 10 sessions.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection": {
+      "primaryLead": "Aakanksha Deoli",
+      "leads": [
+        "Aakanksha Deoli",
+        "Anita Franzione",
+        "Stephanie Kose-Crozier"
+      ],
+      "leadAffiliation": "Edward J. Bloustein School of Planning and Public Policy",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants shared that the program helped them connect outside of their normal routines while building healthier habits.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-look-at-you-grow-wellness-blooms-where-you-water-it": {
+      "primaryLead": "Laura Zottarelli",
+      "leads": [
+        "Jay Stefanelli",
+        "Laura Zottarelli",
+        "Andrea DiSanto",
+        "Ashley Rosal"
+      ],
+      "leadAffiliation": "One Stop Student Services",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants reflected on growth, wellness, and creating intentional moments of care throughout the program.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-meet-your-stretch-goals-creating-physical-and-mental-flexibility": {
+      "primaryLead": "Jillian Lynch",
+      "leads": [
+        "Jillian Lynch",
+        "Steven Malin"
+      ],
+      "leadAffiliation": "Student Affairs · Kinesiology & Health",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants expressed that stretching and movement created opportunities for stress relief and connection.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets": {
+      "primaryLead": "Kathy Dowden",
+      "leads": [
+        "Kathy Dowden",
+        "Joanna Como",
+        "Robert Kurland"
+      ],
+      "leadAffiliation": "One Stop Student Services · Rutgers Business School",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants shared that interacting with pets helped reduce stress and foster connection.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-rooted-in-wellness-growing-health-and-community-though-agriculture-based-experiences": {
+      "primaryLead": "Melissa Bright",
+      "leads": [
+        "Melissa Bright",
+        "Jennifer Korneski"
+      ],
+      "leadAffiliation": "Rutgers Cooperative Extension · Somerset County 4-H",
+      "sponsors": [],
+      "members": [],
+      "quote": "Participants appreciated learning about wellness and community through hands-on agricultural experiences.",
+      "quoteContext": null
+    },
+    "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony": {
+      "primaryLead": "Harna Patel",
+      "leads": [
+        "Harna Patel"
+      ],
+      "leadAffiliation": "SEBS · Plant Biology",
+      "sponsors": [],
+      "members": [
+        "Mya Nester-Watt",
+        "Daniel Jacobs",
+        "Megan Kreuziger",
+        "Vanessa Ortiz",
+        "Lauren Carino",
+        "Amy Meerovich"
+      ],
+      "quote": "The sensory garden created opportunities for calm, reflection, and shared wellness experiences.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-wellness-through-clay": {
+      "primaryLead": "Vivian Glenn",
+      "leads": [
+        "Vivian Glenn"
+      ],
+      "leadAffiliation": "School of Arts and Sciences",
+      "sponsors": [
+        "Sheila Tabanli"
+      ],
+      "members": [
+        "Saule Mikaliunaite",
+        "Leudgiana Marcelin",
+        "Ikjot Paur",
+        "Zabrina Garofalo",
+        "Zofia Garofalo"
+      ],
+      "quote": "I have to slow down and think about something other than school, which is definitely healthy.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement": {
+      "primaryLead": "Ian Joy",
+      "leads": [
+        "Ian Joy",
+        "Gene Angeles"
+      ],
+      "leadAffiliation": "School of Engineering · School of Arts and Sciences",
+      "sponsors": [
+        "Joanne Hunt"
+      ],
+      "members": [],
+      "quote": "Participants shared that movement helped them feel more grounded, connected, and present.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden": {
+      "primaryLead": "Alexandria Ambrose",
+      "leads": [
+        "Alexandria Ambrose"
+      ],
+      "leadAffiliation": "School of Graduate Studies · Ecology, Evolution & Natural Resources",
+      "sponsors": [
+        "Daphne Munroe"
+      ],
+      "members": [
+        "Andre Ascura",
+        "Sophia Piper"
+      ],
+      "quote": "Participants appreciated having a calm outdoor environment where they could connect and reflect together.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp": {
+      "displayName": "Resinate",
+      "primaryLead": "Priya Gohil",
+      "leads": [
+        "Priya Gohil"
+      ],
+      "leadAffiliation": "School of Management and Labor Relations",
+      "sponsors": [
+        "Sheila Tabanli"
+      ],
+      "members": [
+        "Bhavya Reddy",
+        "Aimee Jose",
+        "Alyssa Perez",
+        "Ragavi Shantharam"
+      ],
+      "quote": "Participants shared that resin art gave them a creative outlet while helping them connect with others.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-move-with-meaning-a-wellness-experience-focused-on-mindful-movement-presence-and-emotional": {
+      "primaryLead": "Victoria Valentin",
+      "leads": [
+        "Victoria Valentin",
+        "Syndee Weinberg"
+      ],
+      "leadAffiliation": "Graduate School of Applied & Professional Psychology · Recreation",
+      "sponsors": [
+        "Stacy Trukowski"
+      ],
+      "members": [],
+      "quote": "Participants reflected that the experience encouraged mindfulness and emotional clarity.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-ru-beautiful-a-beloved-night-for-women": {
+      "primaryLead": "Karina Hapun",
+      "leads": [
+        "Karina Hapun"
+      ],
+      "leadAffiliation": "SAS · Kinesiology",
+      "sponsors": [
+        "Sr. Anna Palka"
+      ],
+      "members": [],
+      "quote": "Many participants shared that they appreciated having a space where women could come together, reflect, and feel supported.",
+      "quoteContext": null,
+      "displayName": "Beloved: A Night for Women"
+    },
+    "2025-2026-CG-trail-doodles-incorporating": {
+      "primaryLead": "Anastasia Ikhelson",
+      "leads": [
+        "Anastasia Ikhelson"
+      ],
+      "leadAffiliation": "School of Arts and Sciences",
+      "sponsors": [
+        "Traci Cummings-McGreal"
+      ],
+      "members": [],
+      "quote": "Participants shared that combining art and nature helped them slow down and feel more present.",
+      "quoteContext": null
+    },
+    "2025-2026-CG-planting-a-healthy-mindset": {
+      "primaryLead": "Elise Nitzsche",
+      "leads": [
+        "Elise Nitzsche"
+      ],
+      "leadAffiliation": "SEBS · Plant Biology",
+      "sponsors": [
+        "Gary Altman",
+        "Nrupali Patel"
+      ],
+      "members": [
+        "Shae Zimmermann",
+        "Vaidik Patel"
+      ],
+      "quote": "Participants enjoyed building community while learning new ways to care for their well-being.",
+      "quoteContext": null
+    }
+  }
+}

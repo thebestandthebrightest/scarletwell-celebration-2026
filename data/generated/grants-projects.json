@@ -1,0 +1,585 @@
+[
+  {
+    "id": "2025-2026-WOW-advancing-renewal-wellness-and-healing-through-the-arts",
+    "name": "Advancing Renewal: Wellness and Healing through the Arts",
+    "displayName": "Advancing Renewal",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Megan Lotts",
+    "leads": [
+      "Megan Lotts",
+      "Cassandra Oliveras-Moreno"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "Rutgers Libraries & Mason Gross School of the Arts",
+    "campus": null,
+    "sessions": 4,
+    "reach": 47,
+    "budget": 1000,
+    "format": "workshop",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "These events created meaningful opportunities for individuals to pause, slow down, and engage with art as a pathway to health and wellness in new and accessible ways. In addition, the project helped expand the Rutgers Art Network by connecting like-minded individuals across campuses who share an interest in, or work across, disciplines in the arts.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-ru-beautiful-a-beloved-night-for-women",
+    "name": "RU Beautiful: A Beloved Night for Women",
+    "displayName": "Beloved: A Night for Women",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Karina Hapun",
+    "leads": [
+      "Karina Hapun"
+    ],
+    "sponsors": [
+      "Sr. Anna Palka"
+    ],
+    "members": [],
+    "leadAffiliation": "SAS · Kinesiology",
+    "campus": null,
+    "sessions": 4,
+    "reach": 100,
+    "budget": 1000,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "The most important impact of this project was creating a welcoming space for women to engage in a wellness activity/craft. This was not only noticeable in interactions between participants, but the testimonials truly reflect the hard work the team put in to create this space.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-calisthenics-for-community-the-mindfulness-of-movement",
+    "name": "Calisthenics for Community: The Mindfulness of Movement",
+    "displayName": "Calisthenics for Community",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Ian Joy",
+    "leads": [
+      "Ian Joy",
+      "Gene Angeles"
+    ],
+    "sponsors": [
+      "Joanne Hunt"
+    ],
+    "members": [],
+    "leadAffiliation": "School of Engineering · School of Arts and Sciences",
+    "campus": "Multiple campuses",
+    "sessions": 4,
+    "reach": 200,
+    "budget": 944,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "1. Raising $1500+ for Embrace Kids Foundation at a large scale event at the Yard by doing calisthenics 2. Utilized Grant Funds to secure participation tickets for Rutgers Students to attend intercollegiate calisthenics competition held in New York further developing calisthenics as a sport and nationwide connection",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-clams-crops-and-calm-cultivating-community-though-a-coastal-garden",
+    "name": "Clams, Crops, and Calm: Cultivating Community through a Coastal Garden",
+    "displayName": "Clams, Crops, and Calm",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Alexandria Ambrose",
+    "leads": [
+      "Alexandria Ambrose"
+    ],
+    "sponsors": [
+      "Daphne Munroe"
+    ],
+    "members": [
+      "Andre Ascura",
+      "Sophia Piper"
+    ],
+    "leadAffiliation": "School of Graduate Studies · Ecology, Evolution & Natural Resources",
+    "campus": "Off-campus / field station",
+    "sessions": 6,
+    "reach": 78,
+    "budget": 894,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "One of the most important impacts of the Clam, Crops, and Calm projects was teaching about food literacy by gaining practical skills and understanding of sustainable food systems. Encouraging participants to gain confidence in growing food and making intentional produce choices. Another impact of the project was supporting more connection among students, staff, faculty, and visitors at the Haskin Shellfish Research Lab. The greenhouse has served as a collaborative space where we have been able to foster social and environmental wellness, creating a community among participants.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-embodied-wellness-through-polestar-pilates",
+    "name": "Embodied Wellness through Polestar Pilates",
+    "displayName": "Embodied Wellness through Polestar Pilates",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Frederick Curry",
+    "leads": [
+      "Frederick Curry",
+      "Michael Saxe",
+      "Patty Oehmke"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "Institute for Food, Nutrition, and Health",
+    "campus": null,
+    "sessions": 5,
+    "reach": 36,
+    "budget": 956,
+    "format": "unknown",
+    "wellnessDimensions": [],
+    "impactSummary": null,
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "attendance_confirmed_manual_outcomes_pending"
+  },
+  {
+    "id": "2025-2026-WOW-limitless-wellness-at-rutgers-where-community-meets-connection",
+    "name": "Limitless Wellness at Rutgers: Where Community Meets Connection",
+    "displayName": "Limitless Wellness at Rutgers",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Aakanksha Deoli",
+    "leads": [
+      "Aakanksha Deoli",
+      "Anita Franzione",
+      "Stephanie Kose-Crozier"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "Edward J. Bloustein School of Planning and Public Policy",
+    "campus": "Multiple campuses",
+    "sessions": 6,
+    "reach": 125,
+    "budget": 1000,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "Our project had two key impacts. First, it fostered meaningful cross-campus connections by bringing faculty and staff together in shared wellness experiences to build a stronger sense of community and collaboration across departments. Second, it enhanced overall well-being by providing accessible opportunities for participants to engage in activities that supported physical, mental, and social health.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-look-at-you-grow-wellness-blooms-where-you-water-it",
+    "name": "Look at You GROW: Wellness Blooms Where You Water It",
+    "displayName": "Look at You GROW",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Laura Zottarelli",
+    "leads": [
+      "Jay Stefanelli",
+      "Laura Zottarelli",
+      "Andrea DiSanto",
+      "Ashley Rosal"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "One Stop Student Services",
+    "campus": null,
+    "sessions": 6,
+    "reach": 144,
+    "budget": 1000,
+    "format": "unknown",
+    "wellnessDimensions": [],
+    "impactSummary": "Those who completed the pre- and post-assessments did show improvement across all the dimensions, which indicates increased wellness awareness, more intentional wellness engagement, stronger social connection, and improved perceptions of physical, intellectual and spiritual well-being. Team members have a better understanding of holistic wellness as it relates to all dimensions of wellness. It was important to define each dimension of wellness month-to-month to the team so they can make their own connections of their involvement as it related to the different dimensions. The qualitative data suggests an improved workplace culture, increased accountability, stronger interpersonal connections, and sustained awareness of wellness practices.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-meet-your-stretch-goals-creating-physical-and-mental-flexibility",
+    "name": "Meet Your Stretch Goals: Creating Physical and Mental Flexibility",
+    "displayName": "Meet Your Stretch Goals",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Jillian Lynch",
+    "leads": [
+      "Jillian Lynch",
+      "Steven Malin"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "Student Affairs · Kinesiology & Health",
+    "campus": "Multiple campuses",
+    "sessions": 6,
+    "reach": 57,
+    "budget": 710,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "The two most important impacts of my project came after the conclusion of my Spring Virtual Stretch at your Desk session. I was asked to stay on after by a participant, who said they felt inspired by my message to try and create their own wellness programs, building off the stretching and incorporating resistance bands for a higher-impact experience. I was thrilled that their participation in these sessions inspired them to continue their wellness practices and that they wanted to build off these sessions to continue the work toward wellness at Rutgers. Right after that conversation, our recreation instructor remarked how they were positively surprised by the number of people who attended the Virtual Stretch at your Desk session. They asked if this program would continue and they said they'd love to offer more of these sessions for faculty and staff due to the clear interest that existed. I appreciated that people were responding to this need, one that I felt myself and was the spark that inspired me to apply for this grant.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-move-with-meaning-a-wellness-experience-focused-on-mindful-movement-presence-and-emotional",
+    "name": "Move with Meaning: A Wellness Experience Focused on Mindful Movement, Presence, and Emotional Clarity",
+    "displayName": "Move with Meaning",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Victoria Valentin",
+    "leads": [
+      "Victoria Valentin",
+      "Syndee Weinberg"
+    ],
+    "sponsors": [
+      "Stacy Trukowski"
+    ],
+    "members": [],
+    "leadAffiliation": "Graduate School of Applied & Professional Psychology · Recreation",
+    "campus": null,
+    "sessions": 5,
+    "reach": 35,
+    "budget": 935,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "One of the most important impacts of Move with Meaning was its ability to create a space where participants could slow down and reconnect with themselves. In a fast-paced campus environment, many students, faculty, and staff, move from one obligation to the next without pause. This program intentionally disrupted that pattern, allowing participants to become more aware in their bodies, reflect on their experiences, and engage in wellness beyond just physical movement. A second key impact was fostering a genuine sense of connection and community. Rather than functioning as a typical group fitness class where individuals attend and leave, Move with Meaning created space for dialogue, shared reflection, and vulnerability.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-nourish-to-flourish",
+    "name": "Nourish to Flourish",
+    "displayName": "Nourish to Flourish",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Traci Cummings-McGreal",
+    "leads": [
+      "Barbara Sinacori",
+      "Traci Cummings-McGreal",
+      "Quawntashea Bailey"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "School of Nursing",
+    "campus": "Downtown New Brunswick",
+    "sessions": 4,
+    "reach": 111,
+    "budget": 1000,
+    "format": "hybrid",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "The two most important impacts of the project were enhanced student well-being and strengthened sense of community among undergraduate nursing students. First, the events provided accessible, low-pressure opportunities for students to intentionally engage in stress-reducing activities, which is critical given the rigor of nursing programs. Both quantitative survey data (pre/post responses from Movie Night and Trivia Night) and qualitative feedback indicated increased engagement in wellness behaviors and immediate feelings of reduced stress, relaxation, and mental reset. Second, the project fostered meaningful peer connection and belonging. Across multiple events, participants consistently highlighted the value of connecting with classmates outside of academic settings, describing the experiences as \"a great way to unwind together\" and an opportunity to \"feel supported.\" This sense of community is especially impactful in high-intensity programs, where social support plays a key role in persistence and overall student success.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-paw-sitive-connections-fostering-wellbeing-though-pets",
+    "name": "Paw-sitive Connections: Fostering Wellbeing Through Pets",
+    "displayName": "Paw-sitive Connections",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Kathy Dowden",
+    "leads": [
+      "Kathy Dowden",
+      "Joanna Como",
+      "Robert Kurland"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "One Stop Student Services · Rutgers Business School",
+    "campus": "Busch",
+    "sessions": 2,
+    "reach": 96,
+    "budget": 900,
+    "format": "event",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "Restoring joy and emotional presence in the workday: At its core, was the reintroduction of joy as something both permissible and essential within the workplace. In a culture often oriented toward productivity and output, these gatherings created space for emotional authenticity—laughter, nostalgia, comfort, and even quiet healing. For some, interacting with animals rekindled bonds with pets they had lost, transforming the events into moments of remembrance and renewal. This was not simply stress relief; it was a restoration of emotional presence. By making room for joy, the initiative affirmed that well-being is not separate from work, but foundational to it—suggesting that a truly healthy workplace is one where people are not only productive, but fully human. -Reawakening human connection in shared space: Equally profound, this initiative revealed something deeper than social engagement—it reminded individuals of their innate desire to be seen, known, and connected. What began as simple, pet-centered interactions became moments of genuine recognition between people who had previously coexisted without truly encountering one another. These events softened the invisible boundaries that often structure workplace life, replacing routine anonymity with familiarity and warmth. Over time, this shifted not just behavior, but perception: colleagues became companions, shared space became shared experience, and the workplace evolved into a living community defined by relationship rather than proximity.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-planting-a-healthy-mindset",
+    "name": "Planting a Healthy Mindset",
+    "displayName": "Planting a Healthy Mindset",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Elise Nitzsche",
+    "leads": [
+      "Elise Nitzsche"
+    ],
+    "sponsors": [
+      "Gary Altman",
+      "Nrupali Patel"
+    ],
+    "members": [
+      "Shae Zimmermann",
+      "Vaidik Patel"
+    ],
+    "leadAffiliation": "SEBS · Plant Biology",
+    "campus": "Cook",
+    "sessions": 4,
+    "reach": 100,
+    "budget": 1000,
+    "format": "workshop",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "The most important impact of our project was giving people a chance to interact with nature in a new and exciting way. Our events showed participants that interacting with nature has a variety of physical, social and psychological benefits which will help them implement horticultural activities in their daily lives. Another important impact from our project is a statistically significant, positive projection from survey results. Not only did participants show an increase in wellness and horticultural knowledge, its a significant and noteable increasing trend from across all our events.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-introducing-resinate-resin-jewelry-making-as-storytelling-self-expression-and-everyday-emp",
+    "name": "Introducing Resinate! Resin Jewelry-Making as Storytelling, Self-Expression, and Everyday Empowerment",
+    "displayName": "Resinate",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Priya Gohil",
+    "leads": [
+      "Priya Gohil"
+    ],
+    "sponsors": [
+      "Sheila Tabanli"
+    ],
+    "members": [
+      "Bhavya Reddy",
+      "Aimee Jose",
+      "Alyssa Perez",
+      "Ragavi Shantharam"
+    ],
+    "leadAffiliation": "School of Management and Labor Relations",
+    "campus": null,
+    "sessions": 5,
+    "reach": 122,
+    "budget": 1000,
+    "format": "workshop",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Environmental",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "Making people feel included and like they belonged in the space was extremely important to me. Being hospitable, friendly, and kind came first, because how you make others feel matters most. Everything else comes after. The second major impact of our project was introducing resin jewelry-making, as many participants had never heard of it or tried it before. It was rewarding to see people step out of their comfort zones, try something new, and express their creativity. Some came in with clear ideas, while others made spontaneous decisions, and both approaches led to meaningful outcomes. I hope participants continue exploring resin jewelry in their free time and feel inspired to see jewelry as something customizable, sentimental, and valuable because it is shaped by their own imagination, personal preferences, and artistic vision, created with their own hands rather than purchased from a store.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-rooted-in-wellness-growing-health-and-community-though-agriculture-based-experiences",
+    "name": "Rooted in Wellness: Growing Health and Community Through Agriculture-Based Experiences",
+    "displayName": "Rooted in Wellness",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Melissa Bright",
+    "leads": [
+      "Melissa Bright",
+      "Jennifer Korneski"
+    ],
+    "sponsors": [],
+    "members": [],
+    "leadAffiliation": "Rutgers Cooperative Extension · Somerset County 4-H",
+    "campus": "Off-campus / extension office",
+    "sessions": 6,
+    "reach": 72,
+    "budget": 1000,
+    "format": "series",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual"
+    ],
+    "impactSummary": "Improved employee well-being and stress management: The program provided staff with practical, easy-to-implement wellness strategies that led to noticeable improvements in stress reduction, energy levels, and overall work-life balance. Participants reported feeling more equipped to manage daily workplace demands and sustain healthier routines during the workday. Strengthened workplace culture of wellness and connection: The program helped foster a more supportive and mindful workplace environment by encouraging shared participation in wellness activities and open conversations about self-care. This contributed to increased peer connection and a stronger collective emphasis on employee well-being within the organization.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-trail-doodles-incorporating",
+    "name": "Trail Doodles: Incorporating Art and the Outdoors for Wellness",
+    "displayName": "Trail Doodles",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Anastasia Ikhelson",
+    "leads": [
+      "Anastasia Ikhelson"
+    ],
+    "sponsors": [
+      "Traci Cummings-McGreal"
+    ],
+    "members": [],
+    "leadAffiliation": "School of Arts and Sciences",
+    "campus": null,
+    "sessions": 5,
+    "reach": 68,
+    "budget": 445,
+    "format": "outdoor",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Spiritual"
+    ],
+    "impactSummary": "I would argue that the most important impacts were the ability to connect with nature by spending time outside and creating social connections with participants. Many people involved in RUOC walk out from the experience with new friends and memories, and a better opinion of hiking!",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-WOW-wellness-sensory-garden-cultivating-community-health-and-harmony",
+    "name": "Wellness Sensory Garden: Cultivating Community, Health, and Harmony",
+    "displayName": "Wellness Sensory Garden",
+    "cycleId": "2025-2026",
+    "family": "WOW",
+    "familyLabel": "Wellness at Work",
+    "primaryLead": "Harna Patel",
+    "leads": [
+      "Harna Patel"
+    ],
+    "sponsors": [],
+    "members": [
+      "Mya Nester-Watt",
+      "Daniel Jacobs",
+      "Megan Kreuziger",
+      "Vanessa Ortiz",
+      "Lauren Carino",
+      "Amy Meerovich"
+    ],
+    "leadAffiliation": "SEBS · Plant Biology",
+    "campus": null,
+    "sessions": 6,
+    "reach": 98,
+    "budget": 1000,
+    "format": "unknown",
+    "wellnessDimensions": [],
+    "impactSummary": "Connection! The Wellness Sensory Garden Workshops had participants from all over the University from our Cooperative Extension programs, to IPO, to UHR, and Dean of Students. No one felt excluded, and everyone participated. As people met each other, they shared contact information and planned to connect for their own programs and ideas – and of course for future wellness for them and their other colleagues. Wellness was key, and even if we didn't always get people to fill out their surveys, it was evident from the start to the end of each session people's energy and wellness increased. Often, people would come and immediately talk about their stress levels, busy work schedules, and trying to find time to do all the things. By the end of our events, people were staying longer than anticipated (sometimes by an hour), laughing, smiling big, and asking about the next workshop.",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  },
+  {
+    "id": "2025-2026-CG-wellness-through-clay",
+    "name": "Wellness Through Clay",
+    "displayName": "Wellness Through Clay",
+    "cycleId": "2025-2026",
+    "family": "CG",
+    "familyLabel": "Connection Grant",
+    "primaryLead": "Vivian Glenn",
+    "leads": [
+      "Vivian Glenn"
+    ],
+    "sponsors": [
+      "Sheila Tabanli"
+    ],
+    "members": [
+      "Saule Mikaliunaite",
+      "Leudgiana Marcelin",
+      "Ikjot Paur",
+      "Zabrina Garofalo",
+      "Zofia Garofalo"
+    ],
+    "leadAffiliation": "School of Arts and Sciences",
+    "campus": "Cook/Douglass",
+    "sessions": 8,
+    "reach": 114,
+    "budget": 1000,
+    "format": "workshop",
+    "wellnessDimensions": [
+      "Emotional",
+      "Social",
+      "Physical",
+      "Environmental",
+      "Intellectual",
+      "Occupational",
+      "Spiritual",
+      "Financial"
+    ],
+    "impactSummary": "1. Increased social connection through a shared-table workshop model that encourages interaction and collaboration among participants 2. Created a consistent, accessible outlet for stress relief, mindfulness, and creative expression",
+    "quote": null,
+    "quoteContext": null,
+    "finalReportStatus": "complete"
+  }
+]

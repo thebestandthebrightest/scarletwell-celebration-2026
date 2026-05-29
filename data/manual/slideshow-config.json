@@ -1,0 +1,14 @@
+{
+  "_comment": "Top-level slideshow configuration. Edit values here to change loop timing, visibility, and display order without touching code.",
+  "loopSeconds": 12,
+  "transitionMs": 900,
+  "showLogoCornerOnTitleSlides": false,
+  "hiddenSlideIds": [],
+  "slideOrderOverride": null,
+  "eventMeta": {
+    "eventName": "ScarletWell Celebration",
+    "eventDate": "June 9, 2026",
+    "venue": "Rutgers–New Brunswick",
+    "academicYear": "2025–2026"
+  }
+}
