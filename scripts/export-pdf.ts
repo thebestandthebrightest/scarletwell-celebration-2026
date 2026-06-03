@@ -1,16 +1,19 @@
 #!/usr/bin/env tsx
 // High-fidelity PDF export of the live slideshow.
 //
-// Boots the Next.js dev server, navigates to each slide via export mode
-// (which hides progress chrome and renders one slide at a time), captures
-// a high-DPR PNG per slide, then assembles a single 16:9 PDF where each
-// page is exactly one slide.
+// Runs a production build (`next build`) and then boots `next start`,
+// navigates to each slide via export mode (which hides progress chrome
+// and renders one slide at a time), captures a high-DPR PNG per slide,
+// then assembles a single 16:9 PDF where each page is exactly one slide.
+//
+// Production mode is required so the Next.js dev/build indicator (the
+// black "N" circle in the bottom-left) never appears in the capture.
 //
 // Output: exports/scarletwell-celebration-2026-final.pdf
 //
 // Run: npm run export:pdf
 
-import { spawn, type ChildProcessWithoutNullStreams } from "child_process";
+import { spawn, spawnSync, type ChildProcessWithoutNullStreams } from "child_process";
 import fs from "fs";
 import net from "net";
 import path from "path";
@@ -53,9 +56,9 @@ async function getFreePort(): Promise<number> {
 async function waitForServer(url: string, server: ChildProcessWithoutNullStreams): Promise<void> {
   const started = Date.now();
   let lastError = "";
-  while (Date.now() - started < 90_000) {
+  while (Date.now() - started < 180_000) {
     if (server.exitCode != null) {
-      throw new Error(`Next.js dev server exited before export could start. Last error: ${lastError}`);
+      throw new Error(`Next.js server exited before export could start. Last error: ${lastError}`);
     }
     try {
       const res = await fetch(url);
@@ -69,11 +72,26 @@ async function waitForServer(url: string, server: ChildProcessWithoutNullStreams
   throw new Error(`Timed out waiting for ${url}. Last error: ${lastError}`);
 }
 
-function startNext(port: number): ChildProcessWithoutNullStreams {
+function buildNext(): void {
+  console.log("[next] building production bundle (next build)…");
   const nextBin = path.join(ROOT, "node_modules", ".bin", "next");
-  const server = spawn(nextBin, ["dev", "-p", String(port)], {
+  const result = spawnSync(nextBin, ["build"], {
     cwd: ROOT,
     env: { ...process.env, BROWSER: "none" },
+    stdio: "inherit",
+  });
+  if (result.status !== 0) {
+    throw new Error(`next build failed with exit code ${result.status}`);
+  }
+}
+
+function startNext(port: number): ChildProcessWithoutNullStreams {
+  const nextBin = path.join(ROOT, "node_modules", ".bin", "next");
+  // Use `next start` (production) so the dev/build "N" indicator is
+  // never injected into the page that Playwright screenshots.
+  const server = spawn(nextBin, ["start", "-p", String(port)], {
+    cwd: ROOT,
+    env: { ...process.env, BROWSER: "none", NODE_ENV: "production" },
     stdio: ["ignore", "pipe", "pipe"],
   });
   server.stdout.on("data", (chunk) => process.stdout.write(`[next] ${chunk}`));
@@ -150,6 +168,8 @@ async function buildPdf(pngPaths: string[]): Promise<void> {
 
 async function main(): Promise<void> {
   fs.mkdirSync(EXPORT_DIR, { recursive: true });
+
+  buildNext();
 
   const port = await getFreePort();
   const baseUrl = `http://127.0.0.1:${port}`;

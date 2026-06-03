@@ -98,3 +98,41 @@ main[data-export-mode="true"] .slide-stage {
   width: 0;
   height: 0;
 }
+
+/* Defensive: hide Next.js dev/build indicators in print + export contexts.
+   The PDF export script also runs against `next start` (production), but
+   this guards against any portal/toast injection during capture. */
+nextjs-portal,
+[data-nextjs-toast],
+[data-nextjs-dialog-overlay],
+[data-nextjs-dialog],
+[data-nextjs-build-indicator],
+[data-nextjs-dev-tools],
+.nextjs-toast,
+.nextjs-portal,
+.__nextjs-build-indicator {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+@media print {
+  nextjs-portal,
+  [data-nextjs-toast],
+  [data-nextjs-dialog-overlay],
+  [data-nextjs-dialog],
+  [data-nextjs-build-indicator],
+  [data-nextjs-dev-tools],
+  .nextjs-toast,
+  .nextjs-portal,
+  .__nextjs-build-indicator {
+    display: none !important;
+    visibility: hidden !important;
+  }
+}
+
+/* Hide Next.js indicator during export mode (?export=1) so Playwright
+   never captures the bottom-left dev/build dot. */
+main[data-export-mode="true"] ~ nextjs-portal,
+html:has(main[data-export-mode="true"]) nextjs-portal {
+  display: none !important;
+}
